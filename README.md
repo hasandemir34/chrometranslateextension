@@ -2,7 +2,7 @@
 
 A Chrome extension that shows an instant translation in a small popup next to your text selection on any website.
 
-The source language is detected automatically; you choose the target language.
+The source language is detected automatically; you choose the target language!
 
 ---
 
