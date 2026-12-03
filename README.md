@@ -123,14 +123,14 @@ Result is shown in the popup
 
 ## Development
 
-### Reloading the extension
+
 
 After code changes:
 
 1. Go to `chrome://extensions` → click **Reload** (↻)
 2. Refresh the tab you're testing with **F5**
 
-### Regenerating icons
+### Regenerating icons.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File create-icons.ps1
